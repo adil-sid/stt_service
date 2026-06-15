@@ -17,7 +17,7 @@ from app.core.errors import PayloadTooLargeError, UnsupportedMediaError, Validat
 from app.core.logger import get_logger
 from app.models.loaders import WHISPER_MODEL_KEY
 from app.models.registry import ModelRegistry
-from app.models.asr_whisper import TranscriptionResult
+from app.models.stt_faster_whisper import TranscriptionResult
 
 logger = get_logger(__name__)
 

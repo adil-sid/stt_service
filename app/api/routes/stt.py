@@ -21,7 +21,9 @@ router = APIRouter(tags=["stt"])
 async def transcribe_audio(
     request: Request,
     file: UploadFile = File(...),
-    language: str | None = Form(default=None),
+    language: str | None = Form(default=None,
+    description="ISO 639-1 language code (e.g., 'en', 'es'). Leave blank for auto-detection.",
+    examples = [""]),
 ) -> STTResponse:
     """Transcribe an uploaded audio file using the STT service."""
 

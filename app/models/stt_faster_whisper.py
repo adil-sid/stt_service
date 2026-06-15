@@ -113,6 +113,7 @@ class FasterWhisperSTTModel:
                 device=device,
                 compute_type=compute_type,
                 download_root=cache_dir,
+                local_files_only=self.settings.local_files_only,
             )
 
             logger.info(

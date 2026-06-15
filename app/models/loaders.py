@@ -12,7 +12,7 @@
 
 from app.core.config import Settings
 from app.models.registry import ModelRegistry
-from app.models.asr_whisper import FasterWhisperSTTModel
+from app.models.stt_faster_whisper import FasterWhisperSTTModel
 
 WHISPER_MODEL_KEY = "faster_whisper"
 

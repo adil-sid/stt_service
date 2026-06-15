@@ -48,6 +48,7 @@ class Settings(BaseSettings):
     device: Literal["auto", "cuda", "cpu"] = "auto"
     load_models_on_startup: bool = True
     warmup_on_startup: bool = True
+    local_files_only: bool = False
 
     max_audio_upload_bytes: int = Field(
         default=25 * 1024 * 1024, ge=1024, description="Max upload size in bytes"
