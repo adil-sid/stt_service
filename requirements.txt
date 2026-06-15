@@ -1,0 +1,28 @@
+# ──────────────────────────────────────────────────────────────
+# requirements.txt
+# Python package dependencies for the STT Inference Service.
+# Includes: FastAPI (web framework), uvicorn (ASGI server),
+# pydantic / pydantic-settings (validation & config),
+# faster-whisper (CTranslate2-based Whisper inference),
+# structlog (structured JSON logging), soundfile + pydub
+# (audio decode/convert), pytest + httpx (testing).
+# ──────────────────────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart>=0.0.6
+
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+structlog==24.4.0
+
+faster-whisper>=1.0.0
+ctranslate2>=4.0.0
+huggingface-hub>=0.20.0
+
+numpy>=1.26.4
+soundfile>=0.12.1
+pydub>=0.25.1
+
+httpx==0.28.1
+pytest==8.3.4

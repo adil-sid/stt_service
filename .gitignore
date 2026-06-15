@@ -1,0 +1,15 @@
+# ──────────────────────────────────────────────────────────────
+# .gitignore
+# Git ignore rules for the STT Inference Service.
+# Ignores: Python virtual-environments (venv/), compiled
+# bytecode (__pycache__/), environment secrets (.env),
+# downloaded model weights (model_store/), and pytest cache
+# (.pytest_cache/).
+# ──────────────────────────────────────────────────────────────
+
+.venv/
+__pycache__/
+*.py[cod]
+.env
+model_store/
+.pytest_cache/
